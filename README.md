@@ -4,6 +4,7 @@
 
 1. **建立 2D 遊戲場景**
    - 在 Unity 建立 `MiniGame` 場景，放入貓咪、紅旗、雲朵和天空背景。
+   <img width="120" height="95" alt="螢幕擷取畫面 2026-12-25 140159" src="https://github.com/user-attachments/assets/73452069-44a8-4139-b8b5-5466f0f8ff15" /><img width="83" height="83" alt="螢幕擷取畫面 2026-12-25 140244" src="https://github.com/user-attachments/assets/0f05dc25-0e45-420f-bbc1-7887285d4ab0" /><img width="266" height="130" alt="螢幕擷取畫面 2026-12-25 140212" src="https://github.com/user-attachments/assets/596c0953-9f78-479b-b522-d699012eb112" /><img width="512" height="512" alt="Cloudy_Sky-Blue_03-1024x512" src="https://github.com/user-attachments/assets/9f9942a3-76cc-43ca-8b0b-b906de157d94" />
    - 將六個雲台左右交錯排列，形成一條往上跳的路線。
    - 放大貓咪、縮小雲台和旗子，背景使用原本提供的天空圖片。
 
